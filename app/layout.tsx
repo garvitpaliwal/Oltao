@@ -5,7 +5,7 @@ export const metadata = {
   description: 'Luxury ceiling fans and lighting',
 }
 
-export default function RootLayout({ children }) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <body>{children}</body>
